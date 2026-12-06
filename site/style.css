@@ -1,0 +1,42 @@
+:root {
+  --paper: #fbfcfc; --ink: #17242b; --soft: #55666f; --line: #d5dee2; --accent: #00698f;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --paper: #111a1f; --ink: #e6edf0; --soft: #9db0b9; --line: #2b3a42; --accent: #62c3e8; }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font: 1rem/1.6 "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+}
+main { max-width: 54rem; margin: 0 auto; padding: 4rem 1.5rem; }
+h1 { margin: 0; font-size: clamp(2.4rem, 7vw, 3.6rem); line-height: 1.05; letter-spacing: -0.03em; }
+.title { margin: 0.6rem 0 0; font-size: 1.2rem; color: var(--accent); }
+.contact { display: flex; flex-wrap: wrap; gap: 0.3rem 1.4rem; margin: 1.2rem 0 0; padding: 0; list-style: none; color: var(--soft); }
+a { color: inherit; text-decoration-color: var(--accent); text-underline-offset: 0.2em; }
+a:hover { color: var(--accent); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.summary { max-width: 40rem; margin: 1.8rem 0 0; font-size: 1.1rem; }
+section { margin-top: 2.8rem; padding-top: 1.2rem; border-top: 1px solid var(--line); }
+h2 { margin: 0 0 1.2rem; font-size: 1.25rem; }
+.row { display: grid; grid-template-columns: 11rem 1fr; gap: 0 1.5rem; margin-top: 1.3rem; }
+.side { color: var(--soft); font-size: 0.92rem; padding-top: 0.1rem; }
+h3 { margin: 0; font-size: 1.02rem; }
+.org { color: var(--soft); font-weight: 400; }
+.row p { margin: 0.25rem 0 0; }
+.row .tools { color: var(--soft); font-size: 0.92rem; }
+@media (max-width: 38rem) {
+  main { padding: 2.5rem 1.25rem; }
+  .row { grid-template-columns: 1fr; }
+}
+@media print {
+  :root { --paper: #fff; --ink: #000; --soft: #444; --line: #bbb; --accent: #00698f; }
+  @page { margin: 14mm; }
+  body { font-size: 9.5pt; line-height: 1.4; }
+  main { max-width: none; padding: 0; }
+  h1 { font-size: 24pt; }
+  section { margin-top: 1rem; padding-top: 0.6rem; }
+  h2 { margin-bottom: 0.4rem; }
+  .row { margin-top: 0.6rem; break-inside: avoid; }
+  .summary { font-size: inherit; margin-top: 0.8rem; }
+}

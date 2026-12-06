@@ -1,0 +1,109 @@
+{
+  "profile": {
+    "name": "Can Muslu",
+    "title": "DevOps Engineer & Data Engineer",
+    "location": "Auckland, New Zealand",
+    "email": "alex@muslu.co",
+    "linkedin": "https://www.linkedin.com/in/alexmuslu",
+    "github": "https://github.com/alexmuslu",
+    "summary": "I am a versatile learner who likes to chase new challenges and get better every day. I pick things up quickly by watching how others work, and I take the initiative to help my team leads reach their goals."
+  },
+  "experiences": [
+    {
+      "role": "DevOps Intern",
+      "company": "Veniture/Adaptavist",
+      "start": "2024-06",
+      "end": "2024-08",
+      "description": "Specialised in more than 2 Atlassian apps and developed more than 3 projects.",
+      "skills": ["Jira", "Confluence", "Linux", "SSH"]
+    },
+    {
+      "role": "Junior DevOps - Data Engineer",
+      "company": "3pmetrics",
+      "start": "2023-06",
+      "end": "2024-02",
+      "description": "Became fully proficient in SQL procedures, APIs and GitHub automation cycles.",
+      "skills": ["SQL", "RDBMS", "ASP", "jQuery", "AJAX", "GitHub Actions", "Hash Algorithms", "API"]
+    },
+    {
+      "role": "Junior Database Developer",
+      "company": "Yetkin Gençler",
+      "start": "2023-03",
+      "end": "2024-08",
+      "description": "Specialised in Airtable, Python and Excel across all data processes of Yetkin Gençler.",
+      "skills": ["Python", "Algorithms", "Airtable", "Microsoft Excel"]
+    }
+  ],
+  "projects": [
+    {
+      "name": "COOP Software",
+      "category": "Cross-platform",
+      "description": "Agile project and team management app for multiple platforms."
+    },
+    {
+      "name": "Dima Heating Controller",
+      "category": "IoT / AI",
+      "description": "An AI that manages a heating system and finds the optimal heating for all indoor spaces using a single thermometer, without requiring Big Data."
+    },
+    {
+      "name": "Hamam App",
+      "category": "Mobile",
+      "description": "A platform where travelers can share rides, search for jobs and workers, buy and sell second-hand items, and share guidance in their own languages."
+    },
+    {
+      "name": "Alfred AI",
+      "category": "AI",
+      "description": "Other AIs respond on demand. Alfred aims to estimate what you need before you ask."
+    }
+  ],
+  "responsibilities": [
+    {
+      "role": "Data Science Bootcamp Instructor",
+      "company": "Yildiz Technical University",
+      "start": "2023-05",
+      "end": "2023-08",
+      "description": "Taught \"Data Analysis with Python\" to approximately 60 students, using Seaborn, NumPy, Pandas and Plotly."
+    },
+    {
+      "role": "Chair of the Board",
+      "company": "Pubso Publication Society Amasya",
+      "start": "2021-10",
+      "end": "2022-10",
+      "description": "Worked to move engineering students from a culture of consumption to a culture of production. Published on 3 platforms (YouTube, Medium, Spotify)."
+    },
+    {
+      "role": "Vice Chair of the Board",
+      "company": "IEEE Student Branch Amasya",
+      "start": "2021-09",
+      "end": "2022-06",
+      "description": "Enabled 30 people to produce TEKNOFEST projects within the club and personally advised one team. Pioneered the club's executive committees, one of which later became Pubso."
+    }
+  ],
+  "education": [
+    {
+      "program": "Computer Engineering",
+      "school": "Biruni University",
+      "start": "2020-09",
+      "end": "2025-03",
+      "description": "Took on many responsibilities and reached more than 50% of the students in my faculty."
+    },
+    {
+      "program": "Aspire Leaders Program",
+      "school": "Harvard University",
+      "start": "2023-06",
+      "end": "2023-08",
+      "description": "A leadership summer school for Middle East student leaders."
+    }
+  ],
+  "skills": [
+    { "category": "Cloud & DevOps", "items": ["AWS", "Docker", "Linux", "SSH", "Git", "GitHub"] },
+    { "category": "Data & backend", "items": ["Python", "SQL", "Django", "Flask", ".NET", "ASP", "Airtable"] },
+    { "category": "Frontend & desktop", "items": ["jQuery", "AJAX", "Tailwind", "Electron"] },
+    { "category": "Ways of working", "items": ["Agile", "Jira", "Adaptability", "Communication"] }
+  ],
+  "languages": [
+    { "name": "Turkish", "level": "Native" },
+    { "name": "English", "level": "C2" },
+    { "name": "Russian", "level": "A2" }
+  ]
+}
