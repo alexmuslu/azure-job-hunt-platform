@@ -13,3 +13,7 @@ variable "app" {
 variable "environment" {
   type = string
 }
+
+variable "static_site_location" {
+  type = string
+}
