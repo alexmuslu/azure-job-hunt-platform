@@ -17,18 +17,20 @@ provider "azurerm" {
   features {}
 }
 
-resource "azurerm_resource_group" "jobhunt" {
-  name     = "rg-jobhunt-dev"
-  location = "australiaeast"
+resource "azurerm_resource_group" "cv" {
+  name     = "rg-${var.project}-${var.app}-${var.environment}"
+  location = var.location
   tags = {
-    project    = "jobhunt"
-    managed_by = "terraform"
+    project     = var.project
+    app         = var.app
+    environment = var.environment
+    managed_by  = "terraform"
   }
 }
 
-resource "azurerm_consumption_budget_resource_group" "jobhunt" {
-  name              = "budget-rg-jobhunt-dev"
-  resource_group_id = azurerm_resource_group.jobhunt.id
+resource "azurerm_consumption_budget_resource_group" "cv" {
+  name              = "budget-rg-${var.project}-${var.app}-${var.environment}"
+  resource_group_id = azurerm_resource_group.cv.id
   amount            = 1
   time_grain        = "Monthly"
   time_period {
