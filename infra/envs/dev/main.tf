@@ -45,3 +45,20 @@ resource "azurerm_consumption_budget_subscription" "shield" {
     contact_emails = ["c.tr.muslu@gmail.com", "alex@muslu.co"]
   }
 }
+
+resource "azurerm_consumption_budget_resource_group" "jobhunt" {
+  name              = "budget-rg-jobhunt-dev"
+  resource_group_id = azurerm_resource_group.jobhunt.id
+  amount            = 1
+  time_grain        = "Monthly"
+  time_period {
+    start_date = "2026-12-01T00:00:00Z"
+  }
+  notification {
+    enabled        = true
+    operator       = "GreaterThan"
+    threshold      = 80
+    threshold_type = "Actual"
+    contact_emails = ["c.tr.muslu@gmail.com", "alex@muslu.co"]
+  }
+}
