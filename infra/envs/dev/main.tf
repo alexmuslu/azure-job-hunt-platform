@@ -14,4 +14,8 @@ provider "azurerm" {
 resource "azurerm_resource_group" "jobhunt" {
   name     = "rg-jobhunt-dev"
   location = "australiaeast"
+  tags = {
+    project    = "jobhunt"
+    managed_by = "terraform"
+  }
 }
