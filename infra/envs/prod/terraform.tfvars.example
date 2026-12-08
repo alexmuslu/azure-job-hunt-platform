@@ -1,0 +1,5 @@
+project     = "jobhunt"
+location    = "australiaeast"
+app         = "cv"
+environment = "prod"
+static_site_location = "westus2"
